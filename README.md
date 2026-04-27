@@ -1,6 +1,39 @@
-# 🚀 Portfolio — React + Vite
+# 🌐 My Portfolio
 
-A modern, dark-themed, single-page portfolio website built with React (Vite).
+Welcome to my personal portfolio website 🚀  
+Built using **React + Vite**, designed with a clean **Google-inspired UI theme**.
+
+---
+
+## ✨ Live Demo
+Will be deployed soon using GitHub Pages / Vercel
+ 
+---
+
+## 🚀 Key Highlights
+
+- Responsive design across all devices 📱💻
+- Google-inspired clean UI 🎨
+- Component-based React architecture ⚛️
+- Fast performance using Vite ⚡
+
+## 🧠 About This Project
+
+This portfolio showcases:
+- My skills as a developer 💻
+- Projects I've built 🛠️
+- My learning journey 📚
+- Contact information 📩
+
+The design is inspired by Google's clean and minimal UI style.
+
+---
+## ⚙️ Tech Stack
+
+- React.js ⚛️
+- Vite ⚡
+- HTML5 + CSS3 🎨
+- JavaScript ✨
 
 ---
 
@@ -128,3 +161,17 @@ Output goes into the `dist/` folder. Deploy it to **Vercel**, **Netlify**, or an
 - The contact form logs to the browser console (`F12 → Console`). To actually send emails, integrate [EmailJS](https://www.emailjs.com) or [Formspree](https://formspree.io).
 - All project demo/GitHub links are placeholders — replace them in `Projects.jsx`.
 - Google Fonts are loaded via CDN in `index.html`. Works offline once cached.
+
+---
+
+## 📬 Contact
+
+Feel free to reach out via:
+- Email: harinimohan385@gmail.com
+- LinkedIn: https://www.linkedin.com/in/harini-mohan2007
+- GitHub: https://github.com/hxrixi
+  
+ ---
+
+## 📌 Status
+Project is actively being improved and will be deployed soon.
