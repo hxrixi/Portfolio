@@ -12,7 +12,7 @@ const CONTACT_LINKS = [
     label: 'Email',
     value: 'harinimohan385@gmail.com',
     href: 'mailto:harinimohan385@gmail.com',
-    color: '#7c6bff',
+    color: '#4285F4',
   },
   {
     icon: (
@@ -25,7 +25,7 @@ const CONTACT_LINKS = [
     label: 'LinkedIn',
     value: 'linkedin.com/in/harini-mohan2007',
     href: 'https://www.linkedin.com/in/harini-mohan2007',
-    color: '#ff6b9d',
+    color: '#0A66C2',
   },
   {
     icon: (
@@ -36,7 +36,7 @@ const CONTACT_LINKS = [
     label: 'GitHub',
     value: 'github.com/hxrixi',
     href: 'https://github.com/hxrixi',
-    color: '#4ade80',
+    color: '#333333',
   },
 ]
 

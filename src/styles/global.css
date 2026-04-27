@@ -1,25 +1,45 @@
-/* ── Design Tokens ── */
+/* ── Google-Inspired Design Tokens ── */
 :root {
-  --bg: #FAFAFA;
-  --bg-2: #F5F5F5;
+  /* Soft color palette - Google style */
+  --bg: #FFFFFF;
+  --bg-2: #F8F9FA;
   --bg-card: #FFFFFF;
-  --border: rgba(0,0,0,0.08);
-  --border-hover: rgba(0,0,0,0.15);
-  --text: #111111;
-  --text-muted: #666666;
-  --text-dim: #999999;
-  --accent: #7c6bff;
-  --accent-2: #ff6b9d;
-  --accent-glow: rgba(124, 107, 255, 0.1);
-  --accent-2-glow: rgba(255, 107, 157, 0.1);
-  --font-display: 'Inter', sans-serif;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-hover: rgba(0, 0, 0, 0.12);
+  
+  /* Text colors */
+  --text: #202124;
+  --text-muted: #5F6368;
+  --text-dim: #9AA0A6;
+  
+  /* Google-inspired accent colors */
+  --accent: #4285F4;      /* Google Blue */
+  --accent-2: #EA4335;   /* Google Red */
+  --accent-3: #34A853;   /* Google Green */
+  --accent-4: #FBBC04;   /* Google Yellow */
+  --accent-5: #7B1FA2;   /* Purple accent */
+  
+  --accent-glow: rgba(66, 133, 244, 0.1);
+  --accent-2-glow: rgba(234, 67, 53, 0.1);
+  
+  /* Typography - Poppins & Inter */
+  --font-display: 'Poppins', sans-serif;
   --font-body: 'Inter', sans-serif;
-  --nav-h: 68px;
-  --radius: 16px;
-  --radius-lg: 24px;
-  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  --shadow: 0 4px 20px rgba(0,0,0,0.08);
-  --shadow-hover: 0 8px 30px rgba(0,0,0,0.12);
+  
+  /* Spacing & Sizing */
+  --nav-h: 64px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+  
+  /* Transitions */
+  --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Soft shadows - Google style */
+  --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-hover: 0 8px 24px rgba(0,0,0,0.12);
+  --shadow-lg: 0 16px 48px rgba(0,0,0,0.1);
 }
 
 /* ── Reset ── */
@@ -105,7 +125,7 @@ section {
   align-items: center;
   gap: 8px;
   padding: 12px 28px;
-  border-radius: 12px;
+  border-radius: var(--radius-full);
   font-family: var(--font-display);
   font-size: 0.9rem;
   font-weight: 600;
@@ -117,34 +137,30 @@ section {
 .btn-primary {
   background: var(--accent);
   color: #fff;
-  box-shadow: 0 0 0 0 var(--accent-glow);
+  box-shadow: var(--shadow);
 }
 .btn-primary:hover {
-  background: #9281ff;
-  box-shadow: 0 0 30px var(--accent-glow), 0 8px 24px rgba(124,107,255,0.3);
+  background: #3367D6;
+  box-shadow: var(--shadow-md);
   transform: translateY(-2px);
 }
 .btn-outline {
-  border: 1px solid var(--border-hover);
+  border: 1px solid var(--border);
   color: var(--text);
   background: transparent;
 }
 .btn-outline:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: var(--accent-glow);
+  border-color: var(--border-hover);
+  background: var(--bg-2);
   transform: translateY(-2px);
 }
 .btn-ghost {
   color: var(--text-muted);
-  font-size: 0.82rem;
-  padding: 8px 16px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
+  padding: 8px 12px;
 }
 .btn-ghost:hover {
-  border-color: var(--border-hover);
   color: var(--text);
+  background: rgba(0,0,0,0.04);
 }
 
 /* ── Card base ── */

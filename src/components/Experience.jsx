@@ -6,7 +6,7 @@ const EXPERIENCES = [
     org: 'Sankara College of Science and Commerce',
     period: 'Present',
     type: 'Leadership',
-    color: '#7c6bff',
+    color: '#4285F4',
     points: [
       'Leading the Computer Science department association',
       'Organizing technical events and workshops',
@@ -17,7 +17,7 @@ const EXPERIENCES = [
     org: 'Sankara College of Science and Commerce',
     period: 'Present',
     type: 'Community',
-    color: '#4ade80',
+    color: '#34A853',
     points: [
       'Contributed to development and maintenance of CIA website',
       'Performed outreach and tele-calling for client coordination',
@@ -28,7 +28,7 @@ const EXPERIENCES = [
     org: 'Dr. R.V Arts and Science College',
     period: '2023',
     type: 'Event',
-    color: '#ff6b9d',
+    color: '#EA4335',
     points: [
       'Conducted Hackathon Awareness Program for 120+ students',
       'Promoted participation in technical competitions',

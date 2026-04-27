@@ -7,9 +7,13 @@ function scrollTo(id) {
 export default function Hero() {
   return (
     <section id="hero" className="hero">
-      {/* Background orbs */}
-      <div className="hero-orb orb-1" />
-      <div className="hero-orb orb-2" />
+      {/* Background elements - Google style abstract shapes */}
+      <div className="hero-bg">
+        <div className="hero-shape shape-1" />
+        <div className="hero-shape shape-2" />
+        <div className="hero-shape shape-3" />
+        <div className="hero-dots" />
+      </div>
 
       <div className="container hero-content">
         <div className="hero-badge fade-up" style={{ animationDelay: '0s' }}>

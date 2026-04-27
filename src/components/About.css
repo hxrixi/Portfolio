@@ -5,10 +5,7 @@
   align-items: center;
 }
 .title-accent {
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--accent);
 }
 .about-bio {
   color: var(--text-muted);
@@ -19,26 +16,36 @@
 .about-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
   margin-top: 32px;
 }
 .chip {
-  padding: 6px 16px;
-  border-radius: 99px;
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
   font-size: 0.82rem;
   font-weight: 500;
-  background: rgba(124,107,255,0.08);
-  border: 1px solid rgba(124,107,255,0.2);
-  color: var(--accent);
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
   letter-spacing: 0.02em;
+  transition: var(--transition);
+}
+.chip:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
 }
 
-/* Card */
+/* Card - Google style */
 .about-card {
   padding: 32px;
   display: flex;
   flex-direction: column;
   gap: 28px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
 }
 .about-card-header {
   display: flex;
@@ -47,13 +54,13 @@
 }
 .card-avatar {
   width: 56px; height: 56px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border-radius: var(--radius);
+  background: var(--accent);
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1rem;
   color: #fff;
   flex-shrink: 0;
@@ -78,6 +85,39 @@
   display: flex;
   align-items: flex-start;
   gap: 14px;
+}
+.meta-icon {
+  font-size: 1.2rem;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-2);
+  border-radius: var(--radius);
+  flex-shrink: 0;
+}
+.meta-label {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.meta-value {
+  font-size: 0.95rem;
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
 }
 .meta-icon {
   font-size: 1.1rem;

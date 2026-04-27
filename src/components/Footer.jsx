@@ -23,7 +23,7 @@ export default function Footer() {
         </nav>
 
         <p className="footer-copy">
-          © {new Date().getFullYear()} Alex Kumar. Built with React &amp; ❤️
+          © {new Date().getFullYear()} Harini M. Built with React &amp; ❤️
         </p>
       </div>
     </footer>

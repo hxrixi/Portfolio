@@ -7,25 +7,25 @@ const PROJECTS = [
       'Developed a mobile app with emergency alert features for women\'s safety. Integrated quick-access alert system for real-time assistance.',
     tech: ['MIT App Inventor'],
     github: 'https://github.com/hxrixi',
-    accent: '#7c6bff',
-    size: 'large', // for bento grid
+    accent: '#4285F4',
+    size: 'large',
   },
   {
-    title: 'Incubation Cell Website Development',
+    title: 'Incubation Cell Website',
     description:
       'Built a responsive website as part of incubation training using AI. Focused on user-friendly design and modern web practices.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'AI Tools'],
+    tech: ['HTML', 'CSS', 'JavaScript'],
     github: 'https://github.com/hxrixi',
-    accent: '#ff6b9d',
+    accent: '#EA4335',
     size: 'medium',
   },
   {
-    title: 'Traffic Congestion Solution Prototype',
+    title: 'Traffic Congestion Solution',
     description:
       'Designed an AI-based conceptual solution for urban traffic management.',
     tech: ['AI Tools', 'Prototyping'],
     github: 'https://github.com/hxrixi',
-    accent: '#4ade80',
+    accent: '#34A853',
     size: 'small',
   },
 ]

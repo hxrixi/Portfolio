@@ -22,7 +22,7 @@ export default function About() {
           </div>
         </div>
 
-        {/* Card */}
+        {/* Card - Google style */}
         <div className="about-card card">
           <div className="about-card-header">
             <div className="card-avatar">HM</div>

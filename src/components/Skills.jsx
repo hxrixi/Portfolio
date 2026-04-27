@@ -4,26 +4,26 @@ const SKILL_GROUPS = [
   {
     category: 'Programming',
     icon: '💻',
-    color: '#7c6bff',
-    skills: ['Java (Basic)', 'Python (Basic)'],
+    color: '#4285F4',
+    skills: ['Java', 'Python'],
   },
   {
     category: 'Tools',
     icon: '🛠',
-    color: '#ff6b9d',
-    skills: ['VS Code', 'Git', 'GitHub', 'MIT App Inventor'],
+    color: '#EA4335',
+    skills: ['VS Code', 'Git', 'GitHub'],
   },
   {
     category: 'Software',
     icon: '📱',
-    color: '#4ade80',
-    skills: ['MS Office', 'Canva', 'Google Workspace'],
+    color: '#34A853',
+    skills: ['MS Office', 'Canva'],
   },
   {
     category: 'Technologies',
     icon: '🤖',
-    color: '#fbbf24',
-    skills: ['AI Tools (ChatGPT, Claude, Copilot)'],
+    color: '#FBBC04',
+    skills: ['AI Tools', 'MIT App Inventor'],
   },
 ]
 
@@ -41,7 +41,7 @@ export default function Skills() {
           {SKILL_GROUPS.map(({ category, icon, color, skills }) => (
             <div key={category} className="skill-card card">
               <div className="skill-card-header">
-                <span className="skill-icon" style={{ background: `${color}18`, border: `1px solid ${color}30` }}>
+                <span className="skill-icon" style={{ background: `${color}15`, border: `1px solid ${color}30` }}>
                   {icon}
                 </span>
                 <h3 className="skill-category" style={{ color }}>{category}</h3>
